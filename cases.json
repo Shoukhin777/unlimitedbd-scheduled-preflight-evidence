@@ -1,0 +1,156 @@
+[
+  [
+    {
+      "now": 100,
+      "scheduled_at": 100,
+      "plan_revision": "r1",
+      "requirements": {
+        "inventory": 30
+      },
+      "evidence": {
+        "inventory": {
+          "checked": 90,
+          "revision": "r1",
+          "verified": true
+        }
+      },
+      "grace": 10
+    },
+    {
+      "reuse": true,
+      "gaps": {}
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "scheduled_at": 100,
+      "plan_revision": "r2",
+      "requirements": {
+        "inventory": 30
+      },
+      "evidence": {
+        "inventory": {
+          "checked": 90,
+          "revision": "r1",
+          "verified": true
+        }
+      },
+      "grace": 10
+    },
+    {
+      "reuse": false,
+      "gaps": {
+        "inventory": "plan_changed"
+      }
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "scheduled_at": 100,
+      "plan_revision": "r1",
+      "requirements": {
+        "inventory": 30
+      },
+      "evidence": {
+        "inventory": {
+          "checked": 70,
+          "revision": "r1",
+          "verified": true
+        }
+      },
+      "grace": 10
+    },
+    {
+      "gaps": {
+        "inventory": "stale"
+      }
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "scheduled_at": 110,
+      "plan_revision": "r1",
+      "requirements": {
+        "inventory": 30
+      },
+      "evidence": {
+        "inventory": {
+          "checked": 90,
+          "revision": "r1",
+          "verified": true
+        }
+      },
+      "grace": 10
+    },
+    {
+      "in_review_window": false,
+      "reuse": false
+    }
+  ],
+  [
+    {
+      "now": 111,
+      "scheduled_at": 100,
+      "plan_revision": "r1",
+      "requirements": {
+        "inventory": 30
+      },
+      "evidence": {
+        "inventory": {
+          "checked": 90,
+          "revision": "r1",
+          "verified": true
+        }
+      },
+      "grace": 10
+    },
+    {
+      "in_review_window": false,
+      "reuse": false
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "scheduled_at": 100,
+      "plan_revision": "r1",
+      "requirements": {
+        "inventory": 30
+      },
+      "evidence": {},
+      "grace": 10
+    },
+    {
+      "gaps": {
+        "inventory": "missing"
+      },
+      "fallback_required": true
+    }
+  ],
+  [
+    {
+      "now": 100,
+      "scheduled_at": 100,
+      "plan_revision": "r1",
+      "requirements": {
+        "inventory": 30
+      },
+      "evidence": {
+        "inventory": {
+          "checked": 101,
+          "revision": "r1",
+          "verified": true
+        }
+      },
+      "grace": 10
+    },
+    {
+      "gaps": {
+        "inventory": "future"
+      }
+    }
+  ]
+]

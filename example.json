@@ -1,0 +1,16 @@
+{
+  "now": 100,
+  "scheduled_at": 100,
+  "plan_revision": "r1",
+  "requirements": {
+    "inventory": 30
+  },
+  "evidence": {
+    "inventory": {
+      "checked": 90,
+      "revision": "r1",
+      "verified": true
+    }
+  },
+  "grace": 10
+}

@@ -1,0 +1,11 @@
+# Scheduled Preflight Evidence
+
+> Decide whether cached local preflight evidence can be reused for a specific scheduled review without relying on stale observations or a superseded plan.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Read-only eligibility. Does not trigger a job, authorize publication, or replace review of actual workload quality.
